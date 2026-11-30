@@ -1,0 +1,13 @@
+{
+  "studio": "T2I",
+  "version": "v3.4.1",
+  "buildId": "e6b81b7f",
+  "cudaBackend": "cuda-12.8-x64",
+  "quantization": "GGUF_Q4_K_M / FP8",
+  "attention": "sageattention_triton",
+  "server": {
+    "host": "127.0.0.1",
+    "port": 7860,
+    "openBrowser": true
+  }
+}
